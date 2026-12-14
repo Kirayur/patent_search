@@ -1,0 +1,28 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Изобрети это заново · Разбор выдачи</title>
+<style>
+*{box-sizing:border-box}body{background:#f8f8f4;color:#142f40;font:16px/1.45 system-ui;margin:30px auto;width:min(94%,1220px)}
+h1{font:normal clamp(30px,4vw,48px) Georgia;letter-spacing:-.03em;margin:10px 0}
+small,a,b{color:#006c60}small{font-weight:600;letter-spacing:.04em}
+select{max-width:100%;width:100%;font:inherit;border:1px solid #95afa8;padding:10px;border-radius:4px;background:white;color:inherit}
+main{display:grid;grid-template-columns:1fr 1fr;gap:4%}section{min-width:0}summary{cursor:pointer}details{border-top:1px solid #c6d4d0;padding:12px 0}article{font-size:15px;margin-top:10px}i{font-style:normal;color:#607587}p{margin:12px 0}strong{float:right;padding:0 8px}strong[data-y="2"]{background:#006c60;color:white}strong[data-y="1"]{background:#f6dfa1} @media(max-width:720px){main{display:block}}
+</style>
+<small>ИЗОБРЕТИ ЭТО ЗАНОВО　 /　 СОХРАНЁННАЯ ВЫДАЧА</small>
+<h1>Как меняется первая десятка?</h1>
+<select id="query" aria-label="Запрос"></select>
+<p>LABELSOURCE. Вопросы 1–36 для подбора, 37–60 для проверки.<br>Оценки справа　 <b>2</b> решает задачу　 <b>1</b> частично помогает　 <b>0</b> не помогает. Нажмите на название, чтобы прочитать аннотацию.</p>
+<main><section><select aria-label="Первый метод"></select><div></div></section><section><select aria-label="Второй метод"></select><div></div></section></main>
+<script>
+const [data,docs]=DATA_HERE;
+const names={BM25:"BM25",Dense:"Bi-encoder",RRF:"BM25 + Bi-encoder (RRF)",BM25CE:"BM25 + CE",RRFCE:"RRF + CE",ConvCE:"Convex + CE",DenseCE:"Bi-encoder + CE",Mix25:"Mix25 · 25% CE",Mix50:"Mix50 · 50% CE",Mix75:"Mix75 · 75% CE"};
+const query=document.querySelector('#query');
+for(let [id,[t]] of Object.entries(data))query.add(new Option(id+'　'+t,id));
+query.value='q37';
+function add(p,tag,t){let n=document.createElement(tag);n.textContent=t;p.append(n);return n}
+function show(){for(let s of document.querySelectorAll('section')){
+let method=s.querySelector('select').value,box=s.querySelector('div');box.replaceChildren();
+let [,systems,labels]=data[query.value], [metrics,ranking]=systems[method];
+add(box,'p',metrics.map((m,i)=>['nDCG','AP','RR'][i]+'@10  '+m.toFixed(3).replace('.',',')).join('　'));
+ranking.forEach((id,i)=>{let item=add(box,'details',''),title=add(item,'summary','');
+add(title,'strong',labels[id]).dataset.y=labels[id];add(title,'i',(i+1)+'. ');add(title,'span',docs[id][0]);add(item,'article',docs[id][1]);let a=add(item,'a',id+' ↗');a.href='https://patents.google.com/patent/'+id+'/en';a.target='_blank';a.rel='noopener'})}}
+document.querySelectorAll('section select').forEach((el,i)=>{for(let [k,v] of Object.entries(names))el.add(new Option(v,k));el.value=i?'Mix75':'DenseCE';el.onchange=show});query.onchange=show;show()
+</script></html>

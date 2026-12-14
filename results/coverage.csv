@@ -1,0 +1,61 @@
+qid,split,zero,partial,full,query
+q01,dev,24,6,0,How can I open a package with one hand without spilling what is inside?
+q02,dev,33,1,0,How can I pour out one pill at a time without touching the other pills?
+q03,dev,31,2,1,How can I tell whether a sealed container was opened before I bought it?
+q04,dev,23,4,1,How can I stop a bottle from dripping after I finish pouring?
+q05,dev,23,4,3,How can I close a food bag again after opening it without a separate clip?
+q06,dev,22,1,0,How can I stop a drawer from slamming shut when I push it hard?
+q07,dev,28,9,0,How can I keep a cable from pulling loose when someone trips over it?
+q08,dev,23,4,0,How can I stop rain getting into a vent while still letting air through?
+q09,dev,33,1,0,How can I mount something on a wall and remove it without leaving marks?
+q10,dev,32,1,0,How can I see whether a package got too warm during delivery?
+q11,dev,28,3,2,How can I keep a phone screen readable in bright sunlight?
+q12,dev,32,2,1,How can I unlock a door with wet hands without entering a code?
+q13,dev,22,4,1,How can I spot a water leak under a sink before the floor gets wet?
+q14,dev,34,0,1,How can I stop a battery from getting damaged when I put it in backwards?
+q15,dev,26,2,4,How can I clean a filter without having to take it out of the machine?
+q16,dev,31,3,0,How can I pick up fragile fruit with a robot without bruising it?
+q17,dev,21,4,1,How can I make a device switch to its backup battery without turning off?
+q18,dev,29,0,0,How can I keep a cup level while pushing a stroller over a bump?
+q19,dev,24,8,1,How can I detect a partly blocked nozzle while a machine is still running?
+q20,dev,27,0,1,How can I keep my glasses from fogging up while wearing a face mask?
+q21,dev,24,4,0,How can I tell which items are missing from a shelf without scanning each item by hand?
+q22,dev,28,1,2,How can I stop two sheets from feeding into a printer at the same time?
+q23,dev,31,0,0,How can I stop a chair from rocking on an uneven floor without tools?
+q24,dev,33,2,0,How can I release one small part at a time when the parts are all in a pile?
+q25,dev,15,3,1,How can I stop a washing machine from shaking during the spin cycle?
+q26,dev,19,0,1,How can I find my parked car in a crowded parking lot?
+q27,dev,26,1,1,How can I remove hair wrapped around a vacuum cleaner brush?
+q28,dev,31,4,1,How can I keep food cold in a lunch box without electricity?
+q29,dev,30,2,2,How can I tell when a tire has lost air while I am driving?
+q30,dev,26,2,2,How can I stop a door from pinching a child's fingers?
+q31,dev,27,4,1,How can I water a plant automatically when the soil gets dry?
+q32,dev,31,1,6,How can I stop my camera photos from blurring when my hand shakes?
+q33,dev,22,0,0,How can I separate the yolk from the white of an egg?
+q34,dev,27,0,0,How can I tell when a trash bin is almost full without opening it?
+q35,dev,25,2,3,How can I fold a bicycle so it takes less space on a train?
+q36,dev,31,1,1,How can I charge a phone without plugging a cable into it?
+q37,test,29,0,1,How can I find a lost set of keys using my phone?
+q38,test,18,4,3,How can I reduce the noise of a fan while keeping the air moving?
+q39,test,29,0,0,How can I know when to replace the water filter in my refrigerator?
+q40,test,30,2,0,How can I stop a parked car from rolling away if I forget the handbrake?
+q41,test,23,1,1,How can I keep a lid on a pot while draining the cooking water?
+q42,test,29,3,0,How can a robot vacuum avoid falling down stairs?
+q43,test,29,2,3,How can I tell if a driver is getting sleepy before they fall asleep?
+q44,test,31,2,0,How can I open a tightly closed jar with less force?
+q45,test,18,2,0,How can I keep snow and ice from building up on a windshield wiper?
+q46,test,30,4,1,How can I print on both sides of paper without flipping it by hand?
+q47,test,25,4,0,How can I detect a gas leak in a kitchen and shut off the supply automatically?
+q48,test,30,1,0,How can I stop a shopping cart from rolling down a slope when I let go?
+q49,test,25,0,1,How can I tell when clothes in a dryer are dry enough to stop the cycle?
+q50,test,30,2,0,How can I keep a backpack's weight off my shoulders while walking?
+q51,test,27,2,0,How can I prevent a toilet from overflowing if the drain is blocked?
+q52,test,17,5,2,How can I adjust the height of a desk while my computer stays on it?
+q53,test,33,0,0,How can I make a phone screen harder to read from the side?
+q54,test,18,3,1,How can I stop a dog from pulling hard on its leash during a walk?
+q55,test,24,3,0,How can I detect a bicycle in the blind spot of a car?
+q56,test,27,1,0,How can I get the last bit of toothpaste out of a tube?
+q57,test,25,1,2,How can I remove background noise from my voice during a phone call?
+q58,test,13,3,0,How can I keep a child's car seat from being installed too loosely?
+q59,test,24,2,1,How can I turn off the lights automatically when a room is empty?
+q60,test,26,0,0,How can I stop a zipper from catching the fabric next to it?

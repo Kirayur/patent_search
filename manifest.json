@@ -1,0 +1,31 @@
+{
+  "source": "https://zenodo.org/records/15783125",
+  "source_archive_md5": {
+    "g_cpc_current.tsv.zip": "8211b681c392b2810b5a848e1fcfa308",
+    "g_patent.tsv.zip": "f74fbde4b2adbf980b8e4ed5394f16d2",
+    "g_patent_abstract.tsv.zip": "bb7ff59781633edb61032429a7d8f6f1"
+  },
+  "grant_date_from": "2010-01-01",
+  "grant_date_to": "2024-12-31",
+  "publication_kinds": [
+    "B1",
+    "B2"
+  ],
+  "seed": 20260605,
+  "max_documents": null,
+  "eligible_document_count": 4513606,
+  "document_count": 4513606,
+  "counts_by_cpc_section": {
+    "A": 807831,
+    "B": 845209,
+    "C": 535999,
+    "D": 38046,
+    "E": 150495,
+    "F": 432313,
+    "G": 1814204,
+    "H": 1739073,
+    "Y": 634563,
+    "unclassified": 16971
+  },
+  "corpus_sha256": "9b7e99ffdf7314ece1f4b91fb2f3cbc3848d0dae5c988c027ecd11e21709e320"
+}
